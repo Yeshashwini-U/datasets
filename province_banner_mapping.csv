@@ -1,0 +1,36 @@
+Province_Code,Province,Banner,Store_Count
+AB,Alberta,FreshCo,24
+AB,Alberta,IGA,21
+AB,Alberta,Safeway,59
+AB,Alberta,Sobeys,53
+BC,British Columbia,FreshCo,17
+BC,British Columbia,IGA,3
+BC,British Columbia,Safeway,42
+BC,British Columbia,Sobeys,1
+BC,British Columbia,Thrifty Foods,26
+MB,Manitoba,FreshCo,6
+MB,Manitoba,IGA,4
+MB,Manitoba,Safeway,18
+MB,Manitoba,Sobeys,17
+NB,New Brunswick,Foodland,11
+NB,New Brunswick,IGA,4
+NB,New Brunswick,IGA Extra,3
+NB,New Brunswick,Sobeys,20
+NL,Newfoundland and Labrador,Foodland,26
+NL,Newfoundland and Labrador,Sobeys,13
+NS,Nova Scotia,Foodland,33
+NS,Nova Scotia,Sobeys,42
+ON,Ontario,Farm Boy,52
+ON,Ontario,Foodland,132
+ON,Ontario,FreshCo,108
+ON,Ontario,IGA,1
+ON,Ontario,Safeway,5
+ON,Ontario,Sobeys,73
+PE,Prince Edward Island,Foodland,7
+PE,Prince Edward Island,Sobeys,5
+QC,Quebec,IGA,154
+QC,Quebec,IGA Extra,137
+SK,Saskatchewan,FreshCo,5
+SK,Saskatchewan,IGA,2
+SK,Saskatchewan,Safeway,8
+SK,Saskatchewan,Sobeys,10
