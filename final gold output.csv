@@ -1,0 +1,1143 @@
+store_id,city_name,province_name,fsa,banner,store_weight
+10014,"Division No.  1, Subd. W",Newfoundland and Labrador,A0A,Foodland,2.705657845
+10015,"Division No.  1, Subd. W",Newfoundland and Labrador,A0A,Foodland,2.217232962
+10001,"Division No.  1, Subd. W",Newfoundland and Labrador,A0A,Sobeys,4.86720797
+10016,"Division No.  1, Subd. A",Newfoundland and Labrador,A0B,Foodland,1.329428995
+10002,"Division No.  1, Subd. A",Newfoundland and Labrador,A0B,Sobeys,2.782165549
+10017,"Division No.  7, Subd. E",Newfoundland and Labrador,A0C,Foodland,2.462958608
+10018,"Division No.  2, Subd. L",Newfoundland and Labrador,A0E,Foodland,0.947751911
+10003,"Division No.  2, Subd. L",Newfoundland and Labrador,A0E,Sobeys,3.466641316
+10020,"Division No.  6, Subd. D",Newfoundland and Labrador,A0G,Foodland,1.430118439
+10019,"Division No.  6, Subd. D",Newfoundland and Labrador,A0G,Foodland,1.566813064
+10004,"Division No.  6, Subd. D",Newfoundland and Labrador,A0G,Sobeys,3.816920801
+10021,"Division No.  3, Subd. D",Newfoundland and Labrador,A0H,Foodland,1.163942527
+10005,"Division No.  3, Subd. D",Newfoundland and Labrador,A0H,Sobeys,2.216231509
+10022,"Division No. 10, Subd. B",Newfoundland and Labrador,A0K,Foodland,1.349339099
+10006,"Division No. 10, Subd. B",Newfoundland and Labrador,A0K,Sobeys,4.9518133
+10023,"Division No.  3, Subd. E",Newfoundland and Labrador,A0N,Foodland,3.093250235
+10024,"Division No. 10, Subd. C",Newfoundland and Labrador,A0P,Foodland,3.133819379
+10025,St. John's,Newfoundland and Labrador,A1A,Foodland,1.661870704
+10007,St. John's,Newfoundland and Labrador,A1A,Sobeys,4.868585551
+10026,St. John's,Newfoundland and Labrador,A1B,Foodland,1.392841779
+10008,St. John's,Newfoundland and Labrador,A1B,Sobeys,2.895728306
+10027,St. John's,Newfoundland and Labrador,A1C,Foodland,2.720484478
+10028,St. John's,Newfoundland and Labrador,A1E,Foodland,2.011246782
+10009,St. John's,Newfoundland and Labrador,A1E,Sobeys,3.460296022
+10029,Torbay,Newfoundland and Labrador,A1K,Foodland,3.129703669
+10030,Paradise,Newfoundland and Labrador,A1L,Foodland,1.237700928
+10010,Paradise,Newfoundland and Labrador,A1L,Sobeys,4.506066711
+10031,Portugal Cove-St. Philip's,Newfoundland and Labrador,A1M,Foodland,2.079021637
+10032,Mount Pearl,Newfoundland and Labrador,A1N,Foodland,1.357460385
+10011,Mount Pearl,Newfoundland and Labrador,A1N,Sobeys,4.12642955
+10033,Gander,Newfoundland and Labrador,A1V,Foodland,2.635818438
+10034,Conception Bay South,Newfoundland and Labrador,A1W,Foodland,2.456491063
+10035,Conception Bay South,Newfoundland and Labrador,A1X,Foodland,1.175047729
+10012,Conception Bay South,Newfoundland and Labrador,A1X,Sobeys,2.290380305
+10036,Grand Falls-Windsor,Newfoundland and Labrador,A2A,Foodland,2.009054563
+10037,"Division No.  5, Subd. F",Newfoundland and Labrador,A2H,Foodland,1.727828923
+10013,"Division No.  5, Subd. F",Newfoundland and Labrador,A2H,Sobeys,4.90081642
+10038,Stephenville,Newfoundland and Labrador,A2N,Foodland,2.027869238
+10039,"Division No.  7, Subd. L",Newfoundland and Labrador,A5A,Foodland,1.827963311
+10094,"Inverness, Subd. A",Nova Scotia,B0E,Foodland,0.734471722
+10052,"Inverness, Subd. A",Nova Scotia,B0E,Sobeys,2.698428794
+10095,Halifax,Nova Scotia,B0J,Foodland,0.795686645
+10053,Halifax,Nova Scotia,B0J,Sobeys,2.402286768
+10054,Halifax,Nova Scotia,B0J,Sobeys,1.859746231
+10096,"Pictou, Subd. A",Nova Scotia,B0K,Foodland,1.077177708
+10055,"Pictou, Subd. A",Nova Scotia,B0K,Sobeys,3.276496142
+10097,"Cumberland, Subd. A",Nova Scotia,B0M,Foodland,0.579278446
+10056,"Cumberland, Subd. A",Nova Scotia,B0M,Sobeys,1.616362781
+10098,East Hants,Nova Scotia,B0N,Foodland,1.480198045
+10057,East Hants,Nova Scotia,B0N,Sobeys,3.302150134
+10099,"Kings, Subd. A",Nova Scotia,B0P,Foodland,0.800785451
+10058,"Kings, Subd. A",Nova Scotia,B0P,Sobeys,2.068355965
+10059,"Kings, Subd. A",Nova Scotia,B0P,Sobeys,2.073202683
+10100,"Annapolis, Subd. D",Nova Scotia,B0S,Foodland,0.461466637
+10060,"Annapolis, Subd. D",Nova Scotia,B0S,Sobeys,1.594895273
+10101,Queens,Nova Scotia,B0T,Foodland,0.385505722
+10061,Queens,Nova Scotia,B0T,Sobeys,1.340665404
+10102,Argyle,Nova Scotia,B0W,Foodland,0.823615992
+10062,Argyle,Nova Scotia,B0W,Sobeys,2.077345896
+10063,Cape Breton,Nova Scotia,B1A,Sobeys,2.086002588
+10103,Cape Breton,Nova Scotia,B1P,Foodland,0.388476473
+10064,Cape Breton,Nova Scotia,B1P,Sobeys,1.306460389
+10104,"Antigonish, Subd. A",Nova Scotia,B2G,Foodland,0.386668127
+10065,"Antigonish, Subd. A",Nova Scotia,B2G,Sobeys,1.566429483
+10105,"Pictou, Subd. C",Nova Scotia,B2H,Foodland,0.39737171
+10066,"Pictou, Subd. C",Nova Scotia,B2H,Sobeys,1.593971937
+10106,Truro,Nova Scotia,B2N,Foodland,0.923492617
+10067,Truro,Nova Scotia,B2N,Sobeys,1.649190788
+10107,Halifax,Nova Scotia,B2T,Foodland,0.616003213
+10068,Halifax,Nova Scotia,B2T,Sobeys,1.477648582
+10069,Halifax,Nova Scotia,B2V,Sobeys,1.179571517
+10108,Halifax,Nova Scotia,B2W,Foodland,1.853794447
+10070,Halifax,Nova Scotia,B2W,Sobeys,1.844278591
+10071,Halifax,Nova Scotia,B2X,Sobeys,1.690474825
+10109,Halifax,Nova Scotia,B2Y,Foodland,0.637566656
+10072,Halifax,Nova Scotia,B2Y,Sobeys,1.471383554
+10110,Halifax,Nova Scotia,B3A,Foodland,0.844268084
+10073,Halifax,Nova Scotia,B3A,Sobeys,2.202347461
+10111,Halifax,Nova Scotia,B3G,Foodland,0.384469299
+10074,Halifax,Nova Scotia,B3G,Sobeys,1.096289757
+10112,Halifax,Nova Scotia,B3H,Foodland,0.688808024
+10075,Halifax,Nova Scotia,B3H,Sobeys,1.937101116
+10113,Halifax,Nova Scotia,B3K,Foodland,0.926733411
+10076,Halifax,Nova Scotia,B3K,Sobeys,1.938850893
+10114,Halifax,Nova Scotia,B3L,Foodland,0.576320402
+10077,Halifax,Nova Scotia,B3L,Sobeys,1.630157202
+10115,Halifax,Nova Scotia,B3M,Foodland,1.454258953
+10078,Halifax,Nova Scotia,B3M,Sobeys,3.034550894
+10079,Halifax,Nova Scotia,B3N,Sobeys,1.7688792
+10080,Halifax,Nova Scotia,B3P,Sobeys,1.295265778
+10081,Halifax,Nova Scotia,B3R,Sobeys,1.145150084
+10082,Halifax,Nova Scotia,B3S,Sobeys,1.598046902
+10116,Halifax,Nova Scotia,B3T,Foodland,0.580208695
+10083,Halifax,Nova Scotia,B3T,Sobeys,1.351534878
+10117,Halifax,Nova Scotia,B3Z,Foodland,0.634801968
+10084,Halifax,Nova Scotia,B3Z,Sobeys,1.841628912
+10118,Halifax,Nova Scotia,B4A,Foodland,0.698908203
+10085,Halifax,Nova Scotia,B4A,Sobeys,1.721428489
+10119,Halifax,Nova Scotia,B4B,Foodland,0.641114071
+10086,Halifax,Nova Scotia,B4B,Sobeys,2.107819821
+10120,Halifax,Nova Scotia,B4C,Foodland,0.889044055
+10087,Halifax,Nova Scotia,B4C,Sobeys,1.662922747
+10121,Halifax,Nova Scotia,B4E,Foodland,0.669668417
+10088,Halifax,Nova Scotia,B4E,Sobeys,1.736007295
+10122,"Cumberland, Subd. C",Nova Scotia,B4H,Foodland,0.599439669
+10089,"Cumberland, Subd. C",Nova Scotia,B4H,Sobeys,1.144898324
+10123,"Kings, Subd. C",Nova Scotia,B4N,Foodland,0.559804371
+10090,"Kings, Subd. C",Nova Scotia,B4N,Sobeys,1.644123497
+10124,Lunenburg,Nova Scotia,B4V,Foodland,0.644436063
+10091,Lunenburg,Nova Scotia,B4V,Sobeys,2.224654127
+10125,Yarmouth,Nova Scotia,B5A,Foodland,0.570752144
+10092,Yarmouth,Nova Scotia,B5A,Sobeys,1.614690139
+10126,"Colchester, Subd. C",Nova Scotia,B6L,Foodland,0.242310533
+10093,"Colchester, Subd. C",Nova Scotia,B6L,Sobeys,1.181398185
+10045,Belfast,Prince Edward Island,C0A,Foodland,7.675505811
+10046,Belfast,Prince Edward Island,C0A,Foodland,5.083868789
+10040,Belfast,Prince Edward Island,C0A,Sobeys,18.74451771
+10047,O'Leary,Prince Edward Island,C0B,Foodland,5.447767403
+10041,O'Leary,Prince Edward Island,C0B,Sobeys,14.49138343
+10048,Charlottetown,Prince Edward Island,C1A,Foodland,5.23818364
+10042,Charlottetown,Prince Edward Island,C1A,Sobeys,11.69930149
+10049,"East River, Part 1",Prince Edward Island,C1B,Foodland,1.888499121
+10043,"East River, Part 1",Prince Edward Island,C1B,Sobeys,7.876262751
+10050,New Glasgow,Prince Edward Island,C1E,Foodland,8.294523575
+10051,"Kensington, Part 1",Prince Edward Island,C1N,Foodland,4.215600966
+10044,"Kensington, Part 1",Prince Edward Island,C1N,Sobeys,9.344585321
+10154,Dieppe,New Brunswick,E1A,Foodland,1.282980179
+10150,Dieppe,New Brunswick,E1A,IGA,3.067241021
+10147,Dieppe,New Brunswick,E1A,IGA Extra,4.559150293
+10127,Dieppe,New Brunswick,E1A,Sobeys,3.767116191
+10155,Riverview,New Brunswick,E1B,Foodland,0.586794521
+10148,Riverview,New Brunswick,E1B,IGA Extra,2.637037895
+10128,Riverview,New Brunswick,E1B,Sobeys,2.114392676
+10151,Moncton,New Brunswick,E1C,IGA,2.566933674
+10149,Moncton,New Brunswick,E1C,IGA Extra,2.981949682
+10129,Moncton,New Brunswick,E1C,Sobeys,1.09999131
+10130,Moncton,New Brunswick,E1E,Sobeys,3.010056439
+10156,Moncton,New Brunswick,E1G,Foodland,2.071949562
+10131,Moncton,New Brunswick,E1G,Sobeys,3.8300361
+10157,Newcastle,New Brunswick,E1V,Foodland,0.85224361
+10132,Newcastle,New Brunswick,E1V,Sobeys,3.015953918
+10133,Tracadie,New Brunswick,E1X,Sobeys,3.722569798
+10158,Bathurst,New Brunswick,E2A,Foodland,1.033686582
+10134,Bathurst,New Brunswick,E2A,Sobeys,3.588275079
+10159,Quispamsis,New Brunswick,E2E,Foodland,1.558423664
+10135,Quispamsis,New Brunswick,E2E,Sobeys,3.339793178
+10136,Saint John,New Brunswick,E2J,Sobeys,3.571316962
+10137,Saint John,New Brunswick,E2K,Sobeys,4.361331775
+10160,Saint John,New Brunswick,E2M,Foodland,1.267827297
+10138,Saint John,New Brunswick,E2M,Sobeys,2.991627568
+10161,Burton,New Brunswick,E2V,Foodland,1.19609956
+10139,Burton,New Brunswick,E2V,Sobeys,2.714598766
+10162,Maugerville,New Brunswick,E3A,Foodland,1.338539492
+10152,Maugerville,New Brunswick,E3A,IGA,3.090851129
+10140,Maugerville,New Brunswick,E3A,Sobeys,3.05012462
+10163,New Maryland,New Brunswick,E3B,Foodland,2.27760451
+10153,New Maryland,New Brunswick,E3B,IGA,2.906431427
+10141,New Maryland,New Brunswick,E3B,Sobeys,4.850527211
+10142,New Maryland,New Brunswick,E3C,Sobeys,3.506940755
+10143,Addington,New Brunswick,E3N,Sobeys,2.986931005
+10144,Haut-Madawaska,New Brunswick,E3V,Sobeys,3.116308431
+10164,Beaubassin East / Beaubassin-est,New Brunswick,E4P,Foodland,0.841117395
+10145,Beaubassin East / Beaubassin-est,New Brunswick,E4P,Sobeys,2.53144584
+10146,Upham,New Brunswick,E5N,Sobeys,2.713800884
+10302,Lac-Jacques-Cartier,Quebec,G0A,IGA,0.660395629
+10165,Lac-Jacques-Cartier,Quebec,G0A,IGA Extra,0.99998442
+10303,Rivi�re-Bonaventure,Quebec,G0C,IGA,0.89010018
+10304,Rivi�re-Bonjour,Quebec,G0J,IGA,0.515430419
+10305,Picard,Quebec,G0L,IGA,0.386857212
+10166,Picard,Quebec,G0L,IGA Extra,0.671307312
+10306,Saint-Th�ophile,Quebec,G0M,IGA,0.598966161
+10307,Sainte-Perp�tue,Quebec,G0R,IGA,0.614286848
+10167,Sainte-Perp�tue,Quebec,G0R,IGA Extra,0.754011451
+10308,Inverness,Quebec,G0S,IGA,0.478550522
+10168,Inverness,Quebec,G0S,IGA Extra,0.684902433
+10309,Rivi�re-Mistassini,Quebec,G0W,IGA,0.565163745
+10310,La Tuque,Quebec,G0X,IGA,0.5276048
+10169,La Tuque,Quebec,G0X,IGA Extra,0.710132234
+10311,Qu�bec,Quebec,G1C,IGA,0.281021214
+10170,Qu�bec,Quebec,G1C,IGA Extra,0.411228782
+10312,Qu�bec,Quebec,G1E,IGA,0.197899804
+10171,Qu�bec,Quebec,G1E,IGA Extra,0.316582883
+10313,Qu�bec,Quebec,G1G,IGA,0.173524702
+10172,Qu�bec,Quebec,G1G,IGA Extra,0.26166447
+10314,Qu�bec,Quebec,G1H,IGA,0.191523393
+10173,Qu�bec,Quebec,G1H,IGA Extra,0.336362923
+10315,Qu�bec,Quebec,G1J,IGA,0.161191359
+10174,Qu�bec,Quebec,G1J,IGA Extra,0.245430485
+10175,Qu�bec,Quebec,G1L,IGA Extra,0.391683794
+10316,Qu�bec,Quebec,G1S,IGA,0.144336809
+10176,Qu�bec,Quebec,G1S,IGA Extra,0.258448979
+10177,Qu�bec,Quebec,G1V,IGA Extra,0.349983618
+10178,Qu�bec,Quebec,G1W,IGA Extra,0.349396927
+10317,Qu�bec,Quebec,G1X,IGA,0.207090106
+10179,Qu�bec,Quebec,G1X,IGA Extra,0.317546845
+10318,Qu�bec,Quebec,G2B,IGA,0.232547116
+10180,Qu�bec,Quebec,G2B,IGA Extra,0.259144891
+10181,L'Ancienne-Lorette,Quebec,G2E,IGA Extra,0.391548403
+10319,Rimouski,Quebec,G5L,IGA,0.180235838
+10182,Rimouski,Quebec,G5L,IGA Extra,0.316510736
+10320,Victoriaville,Quebec,G6P,IGA,0.212910842
+10183,Victoriaville,Quebec,G6P,IGA Extra,0.265197017
+10321,L�vis,Quebec,G6V,IGA,0.278322602
+10184,L�vis,Quebec,G6V,IGA Extra,0.339914095
+10322,L�vis,Quebec,G6W,IGA,0.205158801
+10185,L�vis,Quebec,G6W,IGA Extra,0.266179549
+10323,L�vis,Quebec,G6Z,IGA,0.438212886
+10324,L�vis,Quebec,G7A,IGA,0.479867931
+10325,Saguenay,Quebec,G7H,IGA,0.505637196
+10326,Saguenay,Quebec,G7X,IGA,0.492188438
+10327,Trois-Rivi�res,Quebec,G8T,IGA,0.226702559
+10186,Trois-Rivi�res,Quebec,G8T,IGA Extra,0.309262037
+10328,Trois-Rivi�res,Quebec,G8Y,IGA,0.282332261
+10187,Trois-Rivi�res,Quebec,G8Y,IGA Extra,0.332925852
+10329,Montr�al,Quebec,H1A,IGA,0.261796276
+10188,Montr�al,Quebec,H1A,IGA Extra,0.388302243
+10330,Montr�al,Quebec,H1E,IGA,0.299061476
+10189,Montr�al,Quebec,H1E,IGA Extra,0.495047065
+10331,Montr�al,Quebec,H1G,IGA,0.360742198
+10190,Montr�al,Quebec,H1G,IGA Extra,0.554450296
+10332,Montr�al,Quebec,H1H,IGA,0.288410855
+10191,Montr�al,Quebec,H1H,IGA Extra,0.407314155
+10333,Montr�al,Quebec,H1K,IGA,0.276085447
+10192,Montr�al,Quebec,H1K,IGA Extra,0.390530674
+10334,Montr�al,Quebec,H1L,IGA,0.227862651
+10193,Montr�al,Quebec,H1L,IGA Extra,0.354179737
+10335,Montr�al,Quebec,H1M,IGA,0.236709112
+10194,Montr�al,Quebec,H1M,IGA Extra,0.267980352
+10336,Montr�al,Quebec,H1N,IGA,0.204236356
+10195,Montr�al,Quebec,H1N,IGA Extra,0.209696557
+10337,Montr�al,Quebec,H1R,IGA,0.200498121
+10196,Montr�al,Quebec,H1R,IGA Extra,0.296519233
+10338,Montr�al,Quebec,H1S,IGA,0.184763762
+10197,Montr�al,Quebec,H1S,IGA Extra,0.237518213
+10339,Montr�al,Quebec,H1T,IGA,0.155400003
+10198,Montr�al,Quebec,H1T,IGA Extra,0.338909548
+10340,Montr�al,Quebec,H1W,IGA,0.264698853
+10199,Montr�al,Quebec,H1W,IGA Extra,0.361841774
+10341,Montr�al,Quebec,H1X,IGA,0.26674748
+10200,Montr�al,Quebec,H1X,IGA Extra,0.318589403
+10342,Montr�al,Quebec,H1Y,IGA,0.197312147
+10201,Montr�al,Quebec,H1Y,IGA Extra,0.373944156
+10343,Montr�al,Quebec,H1Z,IGA,0.316456024
+10202,Montr�al,Quebec,H1Z,IGA Extra,0.397952831
+10203,Montr�al,Quebec,H2E,IGA Extra,0.424899518
+10344,Montr�al,Quebec,H2J,IGA,0.207542923
+10204,Montr�al,Quebec,H2J,IGA Extra,0.259147031
+10345,Montr�al,Quebec,H2K,IGA,0.214135275
+10205,Montr�al,Quebec,H2K,IGA Extra,0.286582744
+10346,Montr�al,Quebec,H2L,IGA,0.21420593
+10206,Montr�al,Quebec,H2L,IGA Extra,0.278839979
+10347,Montr�al,Quebec,H2R,IGA,0.154172546
+10207,Montr�al,Quebec,H2R,IGA Extra,0.214088746
+10348,Montr�al,Quebec,H2S,IGA,0.157788056
+10208,Montr�al,Quebec,H2S,IGA Extra,0.289766752
+10349,Montr�al,Quebec,H2V,IGA,0.204489415
+10209,Montr�al,Quebec,H2V,IGA Extra,0.27826684
+10210,Montr�al,Quebec,H2X,IGA Extra,0.435595342
+10211,Montr�al,Quebec,H3E,IGA Extra,0.395655239
+10212,Montr�al,Quebec,H3H,IGA Extra,0.376881134
+10350,Montr�al,Quebec,H3N,IGA,0.18288495
+10213,Montr�al,Quebec,H3N,IGA Extra,0.297614802
+10351,Montr�al,Quebec,H3S,IGA,0.220090003
+10214,Montr�al,Quebec,H3S,IGA Extra,0.323366183
+10352,Montr�al,Quebec,H3W,IGA,0.267833626
+10215,Montr�al,Quebec,H3W,IGA Extra,0.347740397
+10353,Hampstead,Quebec,H3X,IGA,0.188523104
+10216,Hampstead,Quebec,H3X,IGA Extra,0.272706112
+10354,Montr�al,Quebec,H4A,IGA,0.207591835
+10217,Montr�al,Quebec,H4A,IGA Extra,0.28965117
+10218,Montr�al,Quebec,H4B,IGA Extra,0.39660297
+10355,Montr�al,Quebec,H4E,IGA,0.227292942
+10219,Montr�al,Quebec,H4E,IGA Extra,0.322797363
+10356,Montr�al,Quebec,H4G,IGA,0.194439104
+10220,Montr�al,Quebec,H4G,IGA Extra,0.344007646
+10357,Montr�al,Quebec,H4L,IGA,0.252698522
+10221,Montr�al,Quebec,H4L,IGA Extra,0.366801816
+10358,Montr�al,Quebec,H4N,IGA,0.232472198
+10222,Montr�al,Quebec,H4N,IGA Extra,0.261431182
+10359,Montr�al,Quebec,H4R,IGA,0.192174441
+10223,Montr�al,Quebec,H4R,IGA Extra,0.262510917
+10224,Montr�al,Quebec,H4V,IGA Extra,0.415828376
+10360,C�te-Saint-Luc,Quebec,H4W,IGA,0.234314674
+10225,C�te-Saint-Luc,Quebec,H4W,IGA Extra,0.286486222
+10226,Laval,Quebec,H7A,IGA Extra,0.402785788
+10361,Laval,Quebec,H7E,IGA,0.189735864
+10227,Laval,Quebec,H7E,IGA Extra,0.272666734
+10228,Laval,Quebec,H7G,IGA Extra,0.393173086
+10362,Laval,Quebec,H7K,IGA,0.177624903
+10229,Laval,Quebec,H7K,IGA Extra,0.205574439
+10363,Laval,Quebec,H7L,IGA,0.249404582
+10230,Laval,Quebec,H7L,IGA Extra,0.364499629
+10364,Laval,Quebec,H7M,IGA,0.186573828
+10231,Laval,Quebec,H7M,IGA Extra,0.263011833
+10365,Laval,Quebec,H7N,IGA,0.253195582
+10232,Laval,Quebec,H7N,IGA Extra,0.453676553
+10366,Laval,Quebec,H7P,IGA,0.227646676
+10233,Laval,Quebec,H7P,IGA Extra,0.354350582
+10367,Laval,Quebec,H7R,IGA,0.202695897
+10234,Laval,Quebec,H7R,IGA Extra,0.28150452
+10368,Laval,Quebec,H7T,IGA,0.248786397
+10235,Laval,Quebec,H7T,IGA Extra,0.299092536
+10369,Laval,Quebec,H7V,IGA,0.193458906
+10236,Laval,Quebec,H7V,IGA Extra,0.252110179
+10370,Laval,Quebec,H7W,IGA,0.330037573
+10237,Laval,Quebec,H7W,IGA Extra,0.493315247
+10371,Laval,Quebec,H7X,IGA,0.223361382
+10238,Laval,Quebec,H7X,IGA Extra,0.281463473
+10372,Montr�al,Quebec,H8N,IGA,0.224175256
+10239,Montr�al,Quebec,H8N,IGA Extra,0.302763329
+10373,Montr�al,Quebec,H8P,IGA,0.161428827
+10240,Montr�al,Quebec,H8P,IGA Extra,0.197490543
+10374,Montr�al,Quebec,H8R,IGA,0.187492879
+10241,Montr�al,Quebec,H8R,IGA Extra,0.297384489
+10375,Montr�al,Quebec,H8S,IGA,0.208809868
+10242,Montr�al,Quebec,H8S,IGA Extra,0.282656489
+10376,Montr�al,Quebec,H9H,IGA,0.18811038
+10243,Montr�al,Quebec,H9H,IGA Extra,0.247033661
+10244,Montr�al,Quebec,H9J,IGA Extra,0.359551191
+10377,Pointe-Claire,Quebec,H9R,IGA,0.188711866
+10245,Pointe-Claire,Quebec,H9R,IGA Extra,0.337414377
+10378,Pointe-Claire,Quebec,H9S,IGA,0.185800814
+10246,Pointe-Claire,Quebec,H9S,IGA Extra,0.267169601
+10379,Cookshire-Eaton,Quebec,J0B,IGA,0.54839086
+10247,Cookshire-Eaton,Quebec,J0B,IGA Extra,0.725856393
+10380,Saint-Lucien,Quebec,J0C,IGA,0.447915849
+10381,Potton,Quebec,J0E,IGA,0.339057834
+10248,Potton,Quebec,J0E,IGA Extra,0.630516382
+10382,Roxton,Quebec,J0H,IGA,0.429065129
+10249,Roxton,Quebec,J0H,IGA Extra,0.526699289
+10383,Frelighsburg,Quebec,J0J,IGA,0.739907339
+10385,Baie-de-la-Bouteille,Quebec,J0K,IGA,0.791170395
+10384,Baie-de-la-Bouteille,Quebec,J0K,IGA,0.655134622
+10250,Baie-de-la-Bouteille,Quebec,J0K,IGA Extra,1.144476357
+10386,Hemmingford,Quebec,J0L,IGA,0.647627922
+10251,Hemmingford,Quebec,J0L,IGA Extra,0.781460568
+10387,Chisasibi,Quebec,J0M,IGA,0.425486209
+10388,Sainte-Anne-des-Plaines,Quebec,J0N,IGA,0.334086932
+10252,Sainte-Anne-des-Plaines,Quebec,J0N,IGA Extra,0.543331701
+10389,Rigaud,Quebec,J0P,IGA,0.705112062
+10390,Mille-Isles,Quebec,J0R,IGA,0.626495497
+10391,Saint-Anicet,Quebec,J0S,IGA,0.542057155
+10392,Baie-des-Chaloupes,Quebec,J0T,IGA,0.325717069
+10253,Baie-des-Chaloupes,Quebec,J0T,IGA Extra,0.48107302
+10393,Duhamel,Quebec,J0V,IGA,0.429457654
+10394,Lac-Nilgaut,Quebec,J0X,IGA,0.417416457
+10254,Lac-Nilgaut,Quebec,J0X,IGA Extra,0.538347961
+10395,Rivi�re-Koksoak,Quebec,J0Y,IGA,0.571572214
+10396,Les Lacs-du-T�miscamingue,Quebec,J0Z,IGA,0.675235963
+10397,Sherbrooke,Quebec,J1E,IGA,0.187789948
+10255,Sherbrooke,Quebec,J1E,IGA Extra,0.302728677
+10398,Sherbrooke,Quebec,J1H,IGA,0.209121413
+10256,Sherbrooke,Quebec,J1H,IGA Extra,0.30897168
+10399,Sherbrooke,Quebec,J1N,IGA,0.228622505
+10257,Sherbrooke,Quebec,J1N,IGA Extra,0.379414798
+10400,Magog,Quebec,J1X,IGA,0.6659843
+10401,Saint-Majorique-de-Grantham,Quebec,J2B,IGA,0.633806567
+10402,Drummondville,Quebec,J2C,IGA,0.212521838
+10258,Drummondville,Quebec,J2C,IGA Extra,0.342758425
+10403,Granby,Quebec,J2G,IGA,0.208760557
+10259,Granby,Quebec,J2G,IGA Extra,0.299358792
+10260,Granby,Quebec,J2H,IGA Extra,0.399762074
+10404,Saint-Hyacinthe,Quebec,J2S,IGA,0.180316017
+10261,Saint-Hyacinthe,Quebec,J2S,IGA Extra,0.282763532
+10405,Saint-Jean-sur-Richelieu,Quebec,J2W,IGA,0.248556968
+10262,Saint-Jean-sur-Richelieu,Quebec,J2W,IGA Extra,0.318321719
+10406,Saint-Jean-sur-Richelieu,Quebec,J3B,IGA,0.259817745
+10263,Saint-Jean-sur-Richelieu,Quebec,J3B,IGA Extra,0.369746596
+10407,Sainte-Julie,Quebec,J3E,IGA,0.222889312
+10264,Sainte-Julie,Quebec,J3E,IGA Extra,0.323861369
+10408,Saint-Mathieu-de-Beloeil,Quebec,J3G,IGA,0.203465702
+10265,Saint-Mathieu-de-Beloeil,Quebec,J3G,IGA Extra,0.382728652
+10409,Mont-Saint-Hilaire,Quebec,J3H,IGA,0.214408618
+10266,Mont-Saint-Hilaire,Quebec,J3H,IGA Extra,0.265639834
+10410,Carignan,Quebec,J3L,IGA,0.334986229
+10267,Carignan,Quebec,J3L,IGA Extra,0.56206398
+10411,Sainte-Anne-de-Sorel,Quebec,J3P,IGA,0.406260803
+10412,Saint-Bruno-de-Montarville,Quebec,J3V,IGA,0.181315551
+10268,Saint-Bruno-de-Montarville,Quebec,J3V,IGA Extra,0.338718134
+10413,Longueuil,Quebec,J3Y,IGA,0.464803385
+10269,Longueuil,Quebec,J3Y,IGA Extra,0.80371235
+10414,Boucherville,Quebec,J4B,IGA,0.312794284
+10270,Boucherville,Quebec,J4B,IGA Extra,0.468903491
+10415,Longueuil,Quebec,J4J,IGA,0.210678121
+10271,Longueuil,Quebec,J4J,IGA Extra,0.310438686
+10416,Longueuil,Quebec,J4K,IGA,0.174879447
+10272,Longueuil,Quebec,J4K,IGA Extra,0.270960419
+10417,Longueuil,Quebec,J4L,IGA,0.23791381
+10273,Longueuil,Quebec,J4L,IGA Extra,0.302654053
+10418,Brossard,Quebec,J4Y,IGA,0.204464534
+10274,Brossard,Quebec,J4Y,IGA Extra,0.276667039
+10419,Brossard,Quebec,J4Z,IGA,0.239085444
+10275,Brossard,Quebec,J4Z,IGA Extra,0.301753199
+10420,Kahnawake,Quebec,J5A,IGA,0.563268283
+10421,Saint-J�r�me,Quebec,J5L,IGA,0.120733216
+10276,Saint-J�r�me,Quebec,J5L,IGA Extra,0.266437572
+10422,Saint-Lin--Laurentides,Quebec,J5M,IGA,0.392947435
+10423,La Prairie,Quebec,J5R,IGA,0.308002521
+10277,La Prairie,Quebec,J5R,IGA Extra,0.458170513
+10424,L'Assomption,Quebec,J5W,IGA,0.514708338
+10425,Repentigny,Quebec,J5Y,IGA,0.197864447
+10278,Repentigny,Quebec,J5Y,IGA Extra,0.36883372
+10426,Repentigny,Quebec,J5Z,IGA,0.22536112
+10279,Repentigny,Quebec,J5Z,IGA Extra,0.292325802
+10427,Repentigny,Quebec,J6A,IGA,0.271313555
+10280,Repentigny,Quebec,J6A,IGA Extra,0.365561856
+10428,Joliette,Quebec,J6E,IGA,0.313646659
+10281,Joliette,Quebec,J6E,IGA Extra,0.511240583
+10429,Ch�teauguay,Quebec,J6J,IGA,0.182469221
+10282,Ch�teauguay,Quebec,J6J,IGA Extra,0.226499386
+10430,Ch�teauguay,Quebec,J6K,IGA,0.1772189
+10283,Ch�teauguay,Quebec,J6K,IGA Extra,0.261445287
+10431,Salaberry-de-Valleyfield,Quebec,J6S,IGA,0.494354681
+10432,Terrebonne,Quebec,J6W,IGA,0.242850283
+10284,Terrebonne,Quebec,J6W,IGA Extra,0.358191861
+10433,Terrebonne,Quebec,J6X,IGA,0.210064571
+10285,Terrebonne,Quebec,J6X,IGA Extra,0.276437479
+10434,Terrebonne,Quebec,J6Y,IGA,0.197941163
+10286,Terrebonne,Quebec,J6Y,IGA Extra,0.232464222
+10435,Blainville,Quebec,J7C,IGA,0.393263755
+10287,Blainville,Quebec,J7C,IGA Extra,0.452293055
+10436,Sainte-Th�r�se,Quebec,J7E,IGA,0.187041079
+10288,Sainte-Th�r�se,Quebec,J7E,IGA Extra,0.329201681
+10437,Mirabel,Quebec,J7J,IGA,0.452744765
+10438,Mascouche,Quebec,J7K,IGA,0.260901421
+10289,Mascouche,Quebec,J7K,IGA Extra,0.339463772
+10439,Terrebonne,Quebec,J7M,IGA,0.140996758
+10290,Terrebonne,Quebec,J7M,IGA Extra,0.257230894
+10440,Mirabel,Quebec,J7N,IGA,0.540974033
+10441,Saint-Eustache,Quebec,J7P,IGA,0.18918117
+10291,Saint-Eustache,Quebec,J7P,IGA Extra,0.205255558
+10442,Saint-Eustache,Quebec,J7R,IGA,0.19656143
+10292,Saint-Eustache,Quebec,J7R,IGA Extra,0.383720885
+10443,Les C�dres,Quebec,J7T,IGA,0.579605365
+10444,Vaudreuil-Dorion,Quebec,J7V,IGA,0.632132883
+10293,Vaudreuil-Dorion,Quebec,J7V,IGA Extra,0.700738318
+10445,Saint-J�r�me,Quebec,J7Y,IGA,0.215878851
+10294,Saint-J�r�me,Quebec,J7Y,IGA Extra,0.279468691
+10446,Saint-J�r�me,Quebec,J7Z,IGA,0.218933856
+10295,Saint-J�r�me,Quebec,J7Z,IGA Extra,0.325154151
+10447,Gatineau,Quebec,J8P,IGA,0.262447236
+10296,Gatineau,Quebec,J8P,IGA Extra,0.2950444
+10448,Gatineau,Quebec,J8R,IGA,0.576987821
+10449,Gatineau,Quebec,J8T,IGA,0.27181647
+10297,Gatineau,Quebec,J8T,IGA Extra,0.466601577
+10450,Cantley,Quebec,J8V,IGA,0.503877123
+10451,Gatineau,Quebec,J8Y,IGA,0.211923562
+10298,Gatineau,Quebec,J8Y,IGA Extra,0.225341593
+10299,Gatineau,Quebec,J9A,IGA Extra,0.404545861
+10452,Gatineau,Quebec,J9H,IGA,0.21014711
+10300,Gatineau,Quebec,J9H,IGA Extra,0.344320811
+10453,Gatineau,Quebec,J9J,IGA,0.266165697
+10301,Gatineau,Quebec,J9J,IGA Extra,0.417960888
+10454,Val-d'Or,Quebec,J9P,IGA,0.50843526
+10455,Rouyn-Noranda,Quebec,J9X,IGA,0.428825833
+10587,Ottawa,Ontario,K0A,Foodland,0.232485643
+10719,Ottawa,Ontario,K0A,FreshCo,0.533449184
+10456,Ottawa,Ontario,K0A,Sobeys,0.55965311
+10588,South Glengarry,Ontario,K0C,Foodland,0.19510057
+10457,South Glengarry,Ontario,K0C,Sobeys,0.414393568
+10589,Leeds and the Thousand Islands,Ontario,K0E,Foodland,0.457924196
+10590,Lanark Highlands,Ontario,K0G,Foodland,0.445746677
+10591,Addington Highlands,Ontario,K0H,Foodland,0.13494688
+10458,Addington Highlands,Ontario,K0H,Sobeys,0.39001549
+10592,Greater Madawaska,Ontario,K0J,Foodland,0.361863964
+10593,Prince Edward County,Ontario,K0K,Foodland,0.126289939
+10720,Prince Edward County,Ontario,K0K,FreshCo,0.225177283
+10534,Prince Edward County,Ontario,K0K,IGA,0.268310035
+10529,Prince Edward County,Ontario,K0K,Safeway,0.312561259
+10459,Prince Edward County,Ontario,K0K,Sobeys,0.26791987
+10594,Hastings Highlands,Ontario,K0L,Foodland,0.127696734
+10721,Hastings Highlands,Ontario,K0L,FreshCo,0.345981828
+10460,Hastings Highlands,Ontario,K0L,Sobeys,0.380509546
+10595,Kawartha Lakes,Ontario,K0M,Foodland,0.182601339
+10461,Kawartha Lakes,Ontario,K0M,Sobeys,0.545886331
+10722,Ottawa,Ontario,K1C,FreshCo,0.424296934
+10596,Ottawa,Ontario,K1G,Foodland,0.111247168
+10723,Ottawa,Ontario,K1G,FreshCo,0.273890076
+10597,Ottawa,Ontario,K1T,Foodland,0.109144861
+10724,Ottawa,Ontario,K1T,FreshCo,0.174754595
+10462,Ottawa,Ontario,K1T,Sobeys,0.225794653
+10535,Ottawa,Ontario,K1V,Farm Boy,0.095245612
+10598,Ottawa,Ontario,K1V,Foodland,0.112974483
+10725,Ottawa,Ontario,K1V,FreshCo,0.174476067
+10463,Ottawa,Ontario,K1V,Sobeys,0.312287875
+10536,Ottawa,Ontario,K2G,Farm Boy,0.120267295
+10599,Ottawa,Ontario,K2G,Foodland,0.081125537
+10726,Ottawa,Ontario,K2G,FreshCo,0.156104588
+10464,Ottawa,Ontario,K2G,Sobeys,0.195776138
+10537,Ottawa,Ontario,K2J,Farm Boy,0.235717974
+10600,Ottawa,Ontario,K2J,Foodland,0.1982338
+10727,Ottawa,Ontario,K2J,FreshCo,0.33374675
+10465,Ottawa,Ontario,K2J,Sobeys,0.105435828
+10601,Ottawa,Ontario,K2S,Foodland,0.500576423
+10538,Ottawa,Ontario,K4A,Farm Boy,0.14687823
+10602,Ottawa,Ontario,K4A,Foodland,0.102169615
+10728,Ottawa,Ontario,K4A,FreshCo,0.176657093
+10466,Ottawa,Ontario,K4A,Sobeys,0.300681027
+10603,South Glengarry,Ontario,K6H,Foodland,0.326073183
+10604,Elizabethtown-Kitley,Ontario,K6V,Foodland,0.328267609
+10539,Kingston,Ontario,K7M,Farm Boy,0.12903825
+10605,Kingston,Ontario,K7M,Foodland,0.095273346
+10729,Kingston,Ontario,K7M,FreshCo,0.195104823
+10467,Kingston,Ontario,K7M,Sobeys,0.21035298
+10606,Laurentian Valley,Ontario,K8A,Foodland,0.28552266
+10607,Belleville,Ontario,K8N,Foodland,0.386682615
+10608,Quinte West,Ontario,K8V,Foodland,0.339765165
+10609,Hamilton,Ontario,K9A,Foodland,0.300512754
+10610,Otonabee-South Monaghan,Ontario,K9J,Foodland,0.577504968
+10611,Kawartha Lakes,Ontario,K9V,Foodland,0.325547757
+10612,Georgina,Ontario,L0E,Foodland,0.246301156
+10613,East Gwillimbury,Ontario,L0G,Foodland,0.480857495
+10614,Georgian Bay,Ontario,L0K,Foodland,0.411377636
+10615,Oro-Medonte,Ontario,L0L,Foodland,0.436938065
+10616,Clearview,Ontario,L0M,Foodland,0.513650258
+10617,Hamilton,Ontario,L0R,Foodland,0.198324991
+10730,Hamilton,Ontario,L0R,FreshCo,0.368976216
+10468,Hamilton,Ontario,L0R,Sobeys,0.512294647
+10618,Fort Erie,Ontario,L0S,Foodland,0.149236667
+10469,Fort Erie,Ontario,L0S,Sobeys,0.631484526
+10619,Clarington,Ontario,L1C,Foodland,0.129849633
+10470,Clarington,Ontario,L1C,Sobeys,0.446697206
+10731,Oshawa,Ontario,L1G,FreshCo,0.487286237
+10620,Oshawa,Ontario,L1H,Foodland,0.342917721
+10732,Oshawa,Ontario,L1J,FreshCo,0.453380807
+10733,Oshawa,Ontario,L1K,FreshCo,0.456224289
+10540,Whitby,Ontario,L1N,Farm Boy,0.166606443
+10621,Whitby,Ontario,L1N,Foodland,0.06690002
+10734,Whitby,Ontario,L1N,FreshCo,0.202197909
+10471,Whitby,Ontario,L1N,Sobeys,0.225034254
+10735,Whitby,Ontario,L1R,FreshCo,0.537294427
+10736,Ajax,Ontario,L1S,FreshCo,0.518440907
+10541,Ajax,Ontario,L1T,Farm Boy,0.157529553
+10622,Ajax,Ontario,L1T,Foodland,0.078645343
+10737,Ajax,Ontario,L1T,FreshCo,0.191145645
+10472,Ajax,Ontario,L1T,Sobeys,0.224825824
+10542,Pickering,Ontario,L1V,Farm Boy,0.148744481
+10623,Pickering,Ontario,L1V,Foodland,0.082805881
+10738,Pickering,Ontario,L1V,FreshCo,0.195559467
+10473,Pickering,Ontario,L1V,Sobeys,0.203648609
+10624,Niagara Falls,Ontario,L2G,Foodland,0.327927627
+10625,Niagara Falls,Ontario,L2H,Foodland,0.322611553
+10626,Welland,Ontario,L3B,Foodland,0.306446977
+10627,Markham,Ontario,L3P,Foodland,0.143755693
+10739,Markham,Ontario,L3P,FreshCo,0.339728932
+10543,Markham,Ontario,L3R,Farm Boy,0.230634304
+10628,Markham,Ontario,L3R,Foodland,0.110513607
+10740,Markham,Ontario,L3R,FreshCo,0.128934486
+10474,Markham,Ontario,L3R,Sobeys,0.254789104
+10544,Markham,Ontario,L3S,Farm Boy,0.109229898
+10629,Markham,Ontario,L3S,Foodland,0.102563916
+10741,Markham,Ontario,L3S,FreshCo,0.22403079
+10475,Markham,Ontario,L3S,Sobeys,0.248620004
+10545,Markham,Ontario,L3T,Farm Boy,0.174804928
+10630,Markham,Ontario,L3T,Foodland,0.072418993
+10742,Markham,Ontario,L3T,FreshCo,0.160844425
+10476,Markham,Ontario,L3T,Sobeys,0.205320126
+10631,Ramara,Ontario,L3V,Foodland,0.160451288
+10477,Ramara,Ontario,L3V,Sobeys,0.414890161
+10546,Newmarket,Ontario,L3X,Farm Boy,0.227697264
+10743,Newmarket,Ontario,L3X,FreshCo,0.296894218
+10632,King,Ontario,L3Y,Foodland,0.099713816
+10744,King,Ontario,L3Y,FreshCo,0.191613344
+10478,King,Ontario,L3Y,Sobeys,0.209960134
+10633,Bradford West Gwillimbury,Ontario,L3Z,Foodland,0.470998031
+10634,Whitchurch-Stouffville,Ontario,L4A,Foodland,0.160060965
+10479,Whitchurch-Stouffville,Ontario,L4A,Sobeys,0.416393151
+10745,Richmond Hill,Ontario,L4B,FreshCo,0.409337747
+10547,Richmond Hill,Ontario,L4C,Farm Boy,0.167223347
+10635,Richmond Hill,Ontario,L4C,Foodland,0.103843567
+10746,Richmond Hill,Ontario,L4C,FreshCo,0.216454993
+10480,Richmond Hill,Ontario,L4C,Sobeys,0.335944235
+10548,Richmond Hill,Ontario,L4E,Farm Boy,0.100566272
+10636,Richmond Hill,Ontario,L4E,Foodland,0.100254705
+10747,Richmond Hill,Ontario,L4E,FreshCo,0.129069271
+10481,Richmond Hill,Ontario,L4E,Sobeys,0.265417389
+10549,Aurora,Ontario,L4G,Farm Boy,0.200482898
+10637,Aurora,Ontario,L4G,Foodland,0.080823709
+10748,Aurora,Ontario,L4G,FreshCo,0.281226699
+10482,Aurora,Ontario,L4G,Sobeys,0.103459578
+10550,Vaughan,Ontario,L4H,Farm Boy,0.256787111
+10638,Vaughan,Ontario,L4H,Foodland,0.105789397
+10749,Vaughan,Ontario,L4H,FreshCo,0.251740301
+10483,Vaughan,Ontario,L4H,Sobeys,0.240736707
+10551,Vaughan,Ontario,L4J,Farm Boy,0.314791242
+10639,Vaughan,Ontario,L4J,Foodland,0.123887373
+10750,Vaughan,Ontario,L4J,FreshCo,0.288503471
+10484,Vaughan,Ontario,L4J,Sobeys,0.322835377
+10552,Vaughan,Ontario,L4L,Farm Boy,0.172195544
+10640,Vaughan,Ontario,L4L,Foodland,0.130145195
+10751,Vaughan,Ontario,L4L,FreshCo,0.122199196
+10485,Vaughan,Ontario,L4L,Sobeys,0.310685549
+10553,Oro-Medonte,Ontario,L4M,Farm Boy,0.147656099
+10641,Oro-Medonte,Ontario,L4M,Foodland,0.081923264
+10752,Oro-Medonte,Ontario,L4M,FreshCo,0.175616327
+10486,Oro-Medonte,Ontario,L4M,Sobeys,0.208563671
+10554,Barrie,Ontario,L4N,Farm Boy,0.224635111
+10642,Barrie,Ontario,L4N,Foodland,0.121935183
+10753,Barrie,Ontario,L4N,FreshCo,0.170027133
+10530,Barrie,Ontario,L4N,Safeway,0.424838931
+10487,Barrie,Ontario,L4N,Sobeys,0.363783595
+10643,Georgina,Ontario,L4P,Foodland,0.378615781
+10754,Richmond Hill,Ontario,L4S,FreshCo,0.464414753
+10755,Mississauga,Ontario,L4T,FreshCo,0.461447641
+10756,Mississauga,Ontario,L4Z,FreshCo,0.420155341
+10555,Mississauga,Ontario,L5A,Farm Boy,0.122584156
+10757,Mississauga,Ontario,L5A,FreshCo,0.183534994
+10488,Mississauga,Ontario,L5A,Sobeys,0.227497295
+10556,Mississauga,Ontario,L5B,Farm Boy,0.229331627
+10644,Mississauga,Ontario,L5B,Foodland,0.133015537
+10758,Mississauga,Ontario,L5B,FreshCo,0.288402022
+10489,Mississauga,Ontario,L5B,Sobeys,0.102618949
+10759,Mississauga,Ontario,L5L,FreshCo,0.581955636
+10557,Mississauga,Ontario,L5M,Farm Boy,0.222661158
+10645,Mississauga,Ontario,L5M,Foodland,0.167684852
+10760,Mississauga,Ontario,L5M,FreshCo,0.288997596
+10531,Mississauga,Ontario,L5M,Safeway,0.496378214
+10490,Mississauga,Ontario,L5M,Sobeys,0.204974029
+10558,Mississauga,Ontario,L5N,Farm Boy,0.533594409
+10646,Mississauga,Ontario,L5N,Foodland,0.171637086
+10761,Mississauga,Ontario,L5N,FreshCo,0.230919674
+10491,Mississauga,Ontario,L5N,Sobeys,0.138654038
+10762,Mississauga,Ontario,L5R,FreshCo,0.454029863
+10559,Mississauga,Ontario,L5V,Farm Boy,0.165550793
+10647,Mississauga,Ontario,L5V,Foodland,0.075927637
+10763,Mississauga,Ontario,L5V,FreshCo,0.231586495
+10492,Mississauga,Ontario,L5V,Sobeys,0.106356303
+10560,Vaughan,Ontario,L6A,Farm Boy,0.323189489
+10648,Vaughan,Ontario,L6A,Foodland,0.091128912
+10764,Vaughan,Ontario,L6A,FreshCo,0.418314511
+10493,Vaughan,Ontario,L6A,Sobeys,0.167407268
+10561,Markham,Ontario,L6C,Farm Boy,0.13245066
+10649,Markham,Ontario,L6C,Foodland,0.07461573
+10765,Markham,Ontario,L6C,FreshCo,0.148912324
+10494,Markham,Ontario,L6C,Sobeys,0.216673791
+10766,Markham,Ontario,L6E,FreshCo,0.416662803
+10562,Oakville,Ontario,L6H,Farm Boy,0.09965957
+10650,Oakville,Ontario,L6H,Foodland,0.119566388
+10767,Oakville,Ontario,L6H,FreshCo,0.20514124
+10495,Oakville,Ontario,L6H,Sobeys,0.343836494
+10563,Oakville,Ontario,L6M,Farm Boy,0.209765216
+10651,Oakville,Ontario,L6M,Foodland,0.146876683
+10768,Oakville,Ontario,L6M,FreshCo,0.138267976
+10496,Oakville,Ontario,L6M,Sobeys,0.43487776
+10564,Brampton,Ontario,L6P,Farm Boy,0.249303275
+10652,Brampton,Ontario,L6P,Foodland,0.10035981
+10769,Brampton,Ontario,L6P,FreshCo,0.37291561
+10497,Brampton,Ontario,L6P,Sobeys,0.393055201
+10565,Brampton,Ontario,L6R,Farm Boy,0.233160736
+10653,Brampton,Ontario,L6R,Foodland,0.150777336
+10770,Brampton,Ontario,L6R,FreshCo,0.340478775
+10498,Brampton,Ontario,L6R,Sobeys,0.433003868
+10566,Brampton,Ontario,L6S,Farm Boy,0.185650647
+10654,Brampton,Ontario,L6S,Foodland,0.082969372
+10771,Brampton,Ontario,L6S,FreshCo,0.132047988
+10499,Brampton,Ontario,L6S,Sobeys,0.281829435
+10772,Brampton,Ontario,L6T,FreshCo,0.462591215
+10773,Brampton,Ontario,L6V,FreshCo,0.493591348
+10567,Brampton,Ontario,L6X,Farm Boy,0.227079617
+10655,Brampton,Ontario,L6X,Foodland,0.133647367
+10774,Brampton,Ontario,L6X,FreshCo,0.235221067
+10500,Brampton,Ontario,L6X,Sobeys,0.259414539
+10568,Brampton,Ontario,L6Y,Farm Boy,0.262012293
+10656,Brampton,Ontario,L6Y,Foodland,0.132799896
+10775,Brampton,Ontario,L6Y,FreshCo,0.208407761
+10501,Brampton,Ontario,L6Y,Sobeys,0.501750889
+10569,Brampton,Ontario,L7A,Farm Boy,0.120107515
+10657,Brampton,Ontario,L7A,Foodland,0.131392077
+10776,Brampton,Ontario,L7A,FreshCo,0.252735018
+10532,Brampton,Ontario,L7A,Safeway,0.348533266
+10502,Brampton,Ontario,L7A,Sobeys,0.314574117
+10658,Caledon,Ontario,L7C,Foodland,0.370765298
+10659,Caledon,Ontario,L7E,Foodland,0.36489289
+10660,Halton Hills,Ontario,L7G,Foodland,0.136681538
+10503,Halton Hills,Ontario,L7G,Sobeys,0.369829108
+10570,Burlington,Ontario,L7L,Farm Boy,0.168551935
+10661,Burlington,Ontario,L7L,Foodland,0.132090363
+10777,Burlington,Ontario,L7L,FreshCo,0.239082441
+10504,Burlington,Ontario,L7L,Sobeys,0.079319789
+10571,Burlington,Ontario,L7M,Farm Boy,0.154405645
+10662,Burlington,Ontario,L7M,Foodland,0.070866949
+10778,Burlington,Ontario,L7M,FreshCo,0.172600438
+10505,Burlington,Ontario,L7M,Sobeys,0.226116682
+10663,Burlington,Ontario,L7P,Foodland,0.37122891
+10664,Hamilton,Ontario,L8B,Foodland,0.316955496
+10779,Hamilton,Ontario,L8E,FreshCo,0.451248196
+10780,Hamilton,Ontario,L9C,FreshCo,0.443459528
+10665,Hamilton,Ontario,L9G,Foodland,0.330369313
+10666,East Gwillimbury,Ontario,L9N,Foodland,0.278815752
+10667,New Tecumseth,Ontario,L9R,Foodland,0.299492809
+10668,Innisfil,Ontario,L9S,Foodland,0.390020615
+10572,Milton,Ontario,L9T,Farm Boy,0.16569973
+10669,Milton,Ontario,L9T,Foodland,0.150010063
+10781,Milton,Ontario,L9T,FreshCo,0.356039607
+10533,Milton,Ontario,L9T,Safeway,0.46817334
+10506,Milton,Ontario,L9T,Sobeys,0.115598096
+10670,Mono,Ontario,L9W,Foodland,0.141180485
+10507,Mono,Ontario,L9W,Sobeys,0.397133887
+10671,Collingwood,Ontario,L9Y,Foodland,0.326474979
+10573,Toronto,Ontario,M1B,Farm Boy,0.177416941
+10672,Toronto,Ontario,M1B,Foodland,0.105626616
+10782,Toronto,Ontario,M1B,FreshCo,0.219929682
+10508,Toronto,Ontario,M1B,Sobeys,0.255927322
+10783,Toronto,Ontario,M1C,FreshCo,0.397747468
+10574,Toronto,Ontario,M1E,Farm Boy,0.142857378
+10673,Toronto,Ontario,M1E,Foodland,0.087841296
+10784,Toronto,Ontario,M1E,FreshCo,0.117391307
+10509,Toronto,Ontario,M1E,Sobeys,0.194953224
+10785,Toronto,Ontario,M1J,FreshCo,0.414159303
+10575,Toronto,Ontario,M1K,Farm Boy,0.095600384
+10674,Toronto,Ontario,M1K,Foodland,0.09035321
+10786,Toronto,Ontario,M1K,FreshCo,0.115441614
+10510,Toronto,Ontario,M1K,Sobeys,0.200015715
+10787,Toronto,Ontario,M1L,FreshCo,0.492324145
+10576,Toronto,Ontario,M1P,Farm Boy,0.201372402
+10788,Toronto,Ontario,M1P,FreshCo,0.267345005
+10511,Toronto,Ontario,M1P,Sobeys,0.118399767
+10789,Toronto,Ontario,M1S,FreshCo,0.47136892
+10577,Toronto,Ontario,M1V,Farm Boy,0.15254137
+10675,Toronto,Ontario,M1V,Foodland,0.081626313
+10790,Toronto,Ontario,M1V,FreshCo,0.180230267
+10512,Toronto,Ontario,M1V,Sobeys,0.197074263
+10578,Toronto,Ontario,M1W,Farm Boy,0.153011594
+10676,Toronto,Ontario,M1W,Foodland,0.070585502
+10791,Toronto,Ontario,M1W,FreshCo,0.129925056
+10513,Toronto,Ontario,M1W,Sobeys,0.213227038
+10579,Toronto,Ontario,M2J,Farm Boy,0.092456229
+10677,Toronto,Ontario,M2J,Foodland,0.123722384
+10792,Toronto,Ontario,M2J,FreshCo,0.195243408
+10514,Toronto,Ontario,M2J,Sobeys,0.233955621
+10580,Toronto,Ontario,M2N,Farm Boy,0.277030566
+10678,Toronto,Ontario,M2N,Foodland,0.214280882
+10793,Toronto,Ontario,M2N,FreshCo,0.370697962
+10515,Toronto,Ontario,M2N,Sobeys,0.113830267
+10794,Toronto,Ontario,M2R,FreshCo,0.507685128
+10795,Toronto,Ontario,M3C,FreshCo,0.437308954
+10796,Toronto,Ontario,M3H,FreshCo,0.409368654
+10797,Toronto,Ontario,M3N,FreshCo,0.540910594
+10581,Toronto,Ontario,M4C,Farm Boy,0.213438055
+10798,Toronto,Ontario,M4C,FreshCo,0.291959924
+10799,Toronto,Ontario,M4J,FreshCo,0.494734923
+10800,Toronto,Ontario,M4Y,FreshCo,0.460736771
+10582,Toronto,Ontario,M5A,Farm Boy,0.114326953
+10679,Toronto,Ontario,M5A,Foodland,0.058504245
+10801,Toronto,Ontario,M5A,FreshCo,0.177012277
+10516,Toronto,Ontario,M5A,Sobeys,0.203986417
+10583,Toronto,Ontario,M5V,Farm Boy,0.176324748
+10680,Toronto,Ontario,M5V,Foodland,0.11252146
+10802,Toronto,Ontario,M5V,FreshCo,0.141042075
+10517,Toronto,Ontario,M5V,Sobeys,0.296064978
+10803,Toronto,Ontario,M6E,FreshCo,0.404794358
+10804,Toronto,Ontario,M6H,FreshCo,0.580317543
+10805,Toronto,Ontario,M6K,FreshCo,0.567830949
+10806,Toronto,Ontario,M6M,FreshCo,0.540199724
+10807,Toronto,Ontario,M6N,FreshCo,0.507685128
+10808,Toronto,Ontario,M6P,FreshCo,0.511641276
+10584,Toronto,Ontario,M8V,Farm Boy,0.103052991
+10681,Toronto,Ontario,M8V,Foodland,0.087805938
+10809,Toronto,Ontario,M8V,FreshCo,0.164283356
+10518,Toronto,Ontario,M8V,Sobeys,0.182986642
+10810,Toronto,Ontario,M9A,FreshCo,0.403959857
+10811,Toronto,Ontario,M9C,FreshCo,0.4170646
+10585,Toronto,Ontario,M9V,Farm Boy,0.145491438
+10682,Toronto,Ontario,M9V,Foodland,0.074099665
+10812,Toronto,Ontario,M9V,FreshCo,0.175160078
+10519,Toronto,Ontario,M9V,Sobeys,0.215824717
+10813,Toronto,Ontario,M9W,FreshCo,0.458325993
+10683,Haldimand County,Ontario,N0A,Foodland,0.36918902
+10684,Centre Wellington,Ontario,N0B,Foodland,0.223333079
+10814,Centre Wellington,Ontario,N0B,FreshCo,0.309306391
+10520,Centre Wellington,Ontario,N0B,Sobeys,0.514225436
+10685,Norfolk County,Ontario,N0E,Foodland,0.414375655
+10686,Brockton,Ontario,N0G,Foodland,0.223191627
+10815,Brockton,Ontario,N0G,FreshCo,0.301482325
+10521,Brockton,Ontario,N0G,Sobeys,0.444026114
+10687,Northern Bruce Peninsula,Ontario,N0H,Foodland,0.179534727
+10522,Northern Bruce Peninsula,Ontario,N0H,Sobeys,0.40430626
+10688,Bayham,Ontario,N0J,Foodland,0.359360464
+10689,West Perth,Ontario,N0K,Foodland,0.255851546
+10690,West Elgin,Ontario,N0L,Foodland,0.174562077
+10523,West Elgin,Ontario,N0L,Sobeys,0.494336105
+10691,North Middlesex,Ontario,N0M,Foodland,0.150392587
+10816,North Middlesex,Ontario,N0M,FreshCo,0.317908197
+10524,North Middlesex,Ontario,N0M,Sobeys,0.46723563
+10692,Lambton Shores,Ontario,N0N,Foodland,0.568078208
+10693,Chatham-Kent,Ontario,N0P,Foodland,0.190164511
+10525,Chatham-Kent,Ontario,N0P,Sobeys,0.513164526
+10694,Lakeshore,Ontario,N0R,Foodland,0.172886334
+10526,Lakeshore,Ontario,N0R,Sobeys,0.4682879
+10817,Guelph,Ontario,N1E,FreshCo,0.499092867
+10695,Guelph/Eramosa,Ontario,N1H,Foodland,0.44964101
+10696,North Dumfries,Ontario,N1R,Foodland,0.544032243
+10818,Kitchener,Ontario,N2E,FreshCo,0.446333917
+10819,Waterloo,Ontario,N2L,FreshCo,0.524931463
+10820,Kitchener,Ontario,N2M,FreshCo,0.482124699
+10821,Brantford,Ontario,N3R,FreshCo,0.440925121
+10697,Brant,Ontario,N3T,Foodland,0.451897251
+10698,Norfolk County,Ontario,N3Y,Foodland,0.279959326
+10699,Meaford,Ontario,N4K,Foodland,0.381891966
+10700,East Zorra-Tavistock,Ontario,N4S,Foodland,0.390700578
+10701,Perth East,Ontario,N5A,Foodland,0.365294687
+10702,Central Elgin,Ontario,N5P,Foodland,0.269079917
+10703,London,Ontario,N5V,Foodland,0.130141153
+10822,London,Ontario,N5V,FreshCo,0.259044962
+10823,London,Ontario,N5Y,FreshCo,0.402074505
+10586,London,Ontario,N6G,Farm Boy,0.140271337
+10704,London,Ontario,N6G,Foodland,0.100046952
+10824,London,Ontario,N6G,FreshCo,0.132644841
+10527,London,Ontario,N6G,Sobeys,0.246761362
+10825,London,Ontario,N6H,FreshCo,0.60386899
+10826,London,Ontario,N6K,FreshCo,0.502461775
+10705,Chatham-Kent,Ontario,N7M,Foodland,0.322086127
+10706,Sarnia,Ontario,N7T,Foodland,0.289633345
+10707,Leamington,Ontario,N8H,Foodland,0.364089298
+10708,Amherstburg,Ontario,N9V,Foodland,0.243550396
+10709,"Nipissing, Unorganized, South Part",Ontario,P0H,Foodland,0.343937666
+10710,"Cochrane, Unorganized, North Part",Ontario,P0L,Foodland,0.311515792
+10711,"Sudbury, Unorganized, North Part",Ontario,P0M,Foodland,0.135028609
+10528,"Sudbury, Unorganized, North Part",Ontario,P0M,Sobeys,0.532880536
+10712,"Thunder Bay, Unorganized",Ontario,P0T,Foodland,0.375741392
+10713,"Kenora, Unorganized",Ontario,P0V,Foodland,0.282740993
+10714,North Bay,Ontario,P1B,Foodland,0.388938856
+10715,"Sudbury, Unorganized, North Part",Ontario,P3E,Foodland,0.320788015
+10716,Timmins,Ontario,P4N,Foodland,0.299338272
+10717,Sault Ste. Marie,Ontario,P6A,Foodland,0.36776728
+10718,"Thunder Bay, Unorganized",Ontario,P7A,Foodland,0.319149923
+10844,Piney,Manitoba,R0A,Safeway,3.338867063
+10827,Piney,Manitoba,R0A,Sobeys,3.155785549
+10862,"Division No. 23, Unorganized",Manitoba,R0B,IGA,1.682756352
+10845,"Division No. 23, Unorganized",Manitoba,R0B,Safeway,2.711945589
+10828,"Division No. 23, Unorganized",Manitoba,R0B,Sobeys,2.039256242
+10863,"Division No. 19, Unorganized",Manitoba,R0C,IGA,2.73050048
+10846,"Division No. 19, Unorganized",Manitoba,R0C,Safeway,3.103054152
+10829,"Division No. 19, Unorganized",Manitoba,R0C,Sobeys,2.82133127
+10847,"Division No.  1, Unorganized",Manitoba,R0E,Safeway,2.449073373
+10830,"Division No.  1, Unorganized",Manitoba,R0E,Sobeys,3.112838431
+10864,Pembina,Manitoba,R0G,IGA,1.624090004
+10848,Pembina,Manitoba,R0G,Safeway,2.399284634
+10831,Pembina,Manitoba,R0G,Sobeys,2.177223935
+10832,North Cypress-Langford,Manitoba,R0K,Sobeys,4.060596759
+10849,Winnipeg,Manitoba,R2C,Safeway,3.503963301
+10833,Winnipeg,Manitoba,R2C,Sobeys,1.195669044
+10866,Winnipeg,Manitoba,R2G,FreshCo,1.202480448
+10850,Winnipeg,Manitoba,R2G,Safeway,1.602965723
+10834,Winnipeg,Manitoba,R2G,Sobeys,1.925579844
+10851,Winnipeg,Manitoba,R2J,Safeway,1.840234935
+10835,Winnipeg,Manitoba,R2J,Sobeys,1.769688255
+10867,Winnipeg,Manitoba,R2K,FreshCo,1.313210308
+10852,Winnipeg,Manitoba,R2K,Safeway,1.751258759
+10836,Winnipeg,Manitoba,R2K,Sobeys,1.696904162
+10868,Winnipeg,Manitoba,R2M,FreshCo,1.367194121
+10853,Winnipeg,Manitoba,R2M,Safeway,1.973789654
+10837,Winnipeg,Manitoba,R2M,Sobeys,1.620262484
+10854,Winnipeg,Manitoba,R2N,Safeway,2.268241786
+10838,Winnipeg,Manitoba,R2N,Sobeys,1.854095856
+10869,Winnipeg,Manitoba,R2P,FreshCo,1.570558004
+10855,Winnipeg,Manitoba,R2P,Safeway,2.032225859
+10839,Winnipeg,Manitoba,R2P,Sobeys,0.73128664
+10856,Winnipeg,Manitoba,R2R,Safeway,3.34028645
+10870,Winnipeg,Manitoba,R2V,FreshCo,2.497764907
+10857,Winnipeg,Manitoba,R2V,Safeway,0.956996401
+10840,Winnipeg,Manitoba,R2V,Sobeys,0.963374466
+10858,Winnipeg,Manitoba,R2W,Safeway,4.596730873
+10859,Winnipeg,Manitoba,R3J,Safeway,3.775263184
+10871,Winnipeg,Manitoba,R3T,FreshCo,1.449505051
+10865,Winnipeg,Manitoba,R3T,IGA,1.32566164
+10860,Winnipeg,Manitoba,R3T,Safeway,1.573083679
+10841,Winnipeg,Manitoba,R3T,Sobeys,1.687357028
+10861,Winnipeg,Manitoba,R3Y,Safeway,4.006194829
+10842,Winnipeg,Manitoba,R3Y,Sobeys,0.876218437
+10843,Cornwallis,Manitoba,R7A,Sobeys,4.325350039
+10882,Mount Hope No. 279,Saskatchewan,S0A,Safeway,4.679038616
+10872,Mount Hope No. 279,Saskatchewan,S0A,Sobeys,4.480044762
+10892,Francis No. 127,Saskatchewan,S0G,FreshCo,3.233426087
+10890,Francis No. 127,Saskatchewan,S0G,IGA,3.557942728
+10883,Francis No. 127,Saskatchewan,S0G,Safeway,3.430860541
+10873,Francis No. 127,Saskatchewan,S0G,Sobeys,3.873766158
+10884,"Division No. 18, Unorganized",Saskatchewan,S0J,Safeway,4.718677924
+10874,"Division No. 18, Unorganized",Saskatchewan,S0J,Sobeys,5.572673303
+10893,Biggar No. 347,Saskatchewan,S0K,FreshCo,4.116991952
+10891,Biggar No. 347,Saskatchewan,S0K,IGA,3.88864624
+10885,Biggar No. 347,Saskatchewan,S0K,Safeway,6.057479226
+10875,Biggar No. 347,Saskatchewan,S0K,Sobeys,4.575714118
+10886,"Division No. 18, Unorganized",Saskatchewan,S0M,Safeway,4.311463233
+10876,"Division No. 18, Unorganized",Saskatchewan,S0M,Sobeys,5.429302998
+10894,Regina,Saskatchewan,S4S,FreshCo,4.725615372
+10877,Regina,Saskatchewan,S4S,Sobeys,1.490387279
+10887,Prince Albert No. 461,Saskatchewan,S6V,Safeway,4.500700248
+10878,Prince Albert No. 461,Saskatchewan,S6V,Sobeys,4.864342703
+10895,Saskatoon,Saskatchewan,S7H,FreshCo,1.894037704
+10888,Saskatoon,Saskatchewan,S7H,Safeway,2.607975184
+10879,Saskatoon,Saskatchewan,S7H,Sobeys,2.604611975
+10880,Corman Park No. 344,Saskatchewan,S7K,Sobeys,7.208075247
+10896,Saskatoon,Saskatchewan,S7L,FreshCo,2.298228413
+10889,Saskatoon,Saskatchewan,S7L,Safeway,2.923744426
+10881,Saskatoon,Saskatchewan,S7L,Sobeys,2.956253563
+11009,Lac la Biche County,Alberta,T0A,IGA,0.630479563
+10950,Lac la Biche County,Alberta,T0A,Safeway,1.016365826
+10897,Lac la Biche County,Alberta,T0A,Sobeys,0.728246994
+11010,Vermilion River County,Alberta,T0B,IGA,0.792130472
+10951,Vermilion River County,Alberta,T0B,Safeway,0.740773133
+10898,Vermilion River County,Alberta,T0B,Sobeys,0.951740044
+11011,Special Area No. 4,Alberta,T0C,IGA,0.703786726
+10952,Special Area No. 4,Alberta,T0C,Safeway,0.818556947
+10899,Special Area No. 4,Alberta,T0C,Sobeys,0.870876524
+10953,Improvement District No. 12 Jasper Park,Alberta,T0E,Safeway,0.569899075
+10900,Improvement District No. 12 Jasper Park,Alberta,T0E,Sobeys,0.839364239
+10954,Opportunity No. 17,Alberta,T0G,Safeway,0.732995266
+10901,Opportunity No. 17,Alberta,T0G,Sobeys,0.71435389
+11030,Mackenzie County,Alberta,T0H,FreshCo,0.701105045
+11012,Mackenzie County,Alberta,T0H,IGA,0.630617727
+10955,Mackenzie County,Alberta,T0H,Safeway,0.716534749
+10902,Mackenzie County,Alberta,T0H,Sobeys,0.928800334
+10956,Special Area No. 2,Alberta,T0J,Safeway,0.879376649
+10903,Special Area No. 2,Alberta,T0J,Sobeys,0.889305459
+11013,Forty Mile County No. 8,Alberta,T0K,IGA,0.673726609
+10957,Forty Mile County No. 8,Alberta,T0K,Safeway,0.74573465
+10904,Forty Mile County No. 8,Alberta,T0K,Sobeys,0.562222676
+10958,Improvement District No. 9 Banff,Alberta,T0L,Safeway,1.034780596
+10905,Improvement District No. 9 Banff,Alberta,T0L,Sobeys,0.656945451
+11014,Clearwater County,Alberta,T0M,IGA,0.572196669
+10959,Clearwater County,Alberta,T0M,Safeway,0.891248691
+10906,Clearwater County,Alberta,T0M,Sobeys,0.813164181
+10960,Lethbridge,Alberta,T1H,Safeway,0.984305496
+10961,Lethbridge County,Alberta,T1K,Safeway,0.859233949
+10907,Lethbridge County,Alberta,T1K,Sobeys,0.703680028
+10962,Foothills County,Alberta,T1S,Safeway,0.710306793
+10908,Foothills County,Alberta,T1S,Sobeys,0.698084991
+11031,Calgary,Alberta,T1Y,FreshCo,0.443384609
+11015,Calgary,Alberta,T1Y,IGA,0.441431016
+10963,Calgary,Alberta,T1Y,Safeway,0.529396561
+10909,Calgary,Alberta,T1Y,Sobeys,0.603727379
+11032,Calgary,Alberta,T2A,FreshCo,0.649607452
+11016,Calgary,Alberta,T2A,IGA,0.484605679
+10964,Calgary,Alberta,T2A,Safeway,0.250948643
+10910,Calgary,Alberta,T2A,Sobeys,0.811877117
+10965,Calgary,Alberta,T2E,Safeway,0.615519311
+10911,Calgary,Alberta,T2E,Sobeys,0.69639415
+10966,Calgary,Alberta,T2J,Safeway,0.685221984
+10912,Calgary,Alberta,T2J,Sobeys,0.730577801
+10967,Calgary,Alberta,T2K,Safeway,0.648110755
+10913,Calgary,Alberta,T2K,Sobeys,0.536385083
+10968,Calgary,Alberta,T2T,Safeway,0.934976922
+10969,Calgary,Alberta,T2V,Safeway,0.993107944
+10970,Calgary,Alberta,T2W,Safeway,0.578271325
+10914,Calgary,Alberta,T2W,Sobeys,0.598555052
+11033,Calgary,Alberta,T2X,FreshCo,0.509288027
+11017,Calgary,Alberta,T2X,IGA,0.464765139
+10971,Calgary,Alberta,T2X,Safeway,0.548085956
+10915,Calgary,Alberta,T2X,Sobeys,0.567004408
+11034,Calgary,Alberta,T2Y,FreshCo,0.464540315
+11018,Calgary,Alberta,T2Y,IGA,0.467991203
+10972,Calgary,Alberta,T2Y,Safeway,0.678585004
+10916,Calgary,Alberta,T2Y,Sobeys,0.693643424
+11035,Calgary,Alberta,T2Z,FreshCo,0.564971696
+11019,Calgary,Alberta,T2Z,IGA,0.601137423
+10973,Calgary,Alberta,T2Z,Safeway,0.709423394
+10917,Calgary,Alberta,T2Z,Sobeys,0.6773519
+11036,Calgary,Alberta,T3A,FreshCo,0.460557521
+10974,Calgary,Alberta,T3A,Safeway,0.656379315
+10918,Calgary,Alberta,T3A,Sobeys,0.792758756
+10975,Calgary,Alberta,T3B,Safeway,1.167090651
+10919,Calgary,Alberta,T3B,Sobeys,0.269364385
+11037,Calgary,Alberta,T3E,FreshCo,0.415178612
+10976,Calgary,Alberta,T3E,Safeway,0.533560239
+10920,Calgary,Alberta,T3E,Sobeys,0.556479869
+11038,Calgary,Alberta,T3G,FreshCo,0.575925376
+11020,Calgary,Alberta,T3G,IGA,0.514258161
+10977,Calgary,Alberta,T3G,Safeway,0.634857353
+10921,Calgary,Alberta,T3G,Sobeys,0.278082672
+11039,Calgary,Alberta,T3H,FreshCo,0.494355836
+11021,Calgary,Alberta,T3H,IGA,0.54789152
+10978,Calgary,Alberta,T3H,Safeway,0.596428167
+10922,Calgary,Alberta,T3H,Sobeys,0.852417445
+11040,Calgary,Alberta,T3J,FreshCo,0.624201772
+11022,Calgary,Alberta,T3J,IGA,0.536548402
+10979,Calgary,Alberta,T3J,Safeway,0.702707258
+10923,Calgary,Alberta,T3J,Sobeys,0.676876957
+11041,Calgary,Alberta,T3K,FreshCo,0.624450821
+11023,Calgary,Alberta,T3K,IGA,0.535373971
+10980,Calgary,Alberta,T3K,Safeway,0.85111473
+10924,Calgary,Alberta,T3K,Sobeys,0.630840908
+10981,Rocky View County,Alberta,T3L,Safeway,0.995025309
+11042,Calgary,Alberta,T3M,FreshCo,0.382911321
+11024,Calgary,Alberta,T3M,IGA,0.339633574
+10982,Calgary,Alberta,T3M,Safeway,0.561582225
+10925,Calgary,Alberta,T3M,Sobeys,0.56743745
+10983,Calgary,Alberta,T3N,Safeway,0.6739031
+10926,Calgary,Alberta,T3N,Sobeys,0.528284788
+10984,Rocky View County,Alberta,T3R,Safeway,0.566395771
+10927,Rocky View County,Alberta,T3R,Sobeys,0.508200188
+11025,Rocky View County,Alberta,T4B,IGA,0.652428445
+10985,Rocky View County,Alberta,T4B,Safeway,0.726684772
+10928,Rocky View County,Alberta,T4B,Sobeys,0.749074839
+10986,Rocky View County,Alberta,T4C,Safeway,0.610677747
+10929,Rocky View County,Alberta,T4C,Sobeys,0.739844473
+10987,Red Deer,Alberta,T4P,Safeway,0.467340701
+10930,Red Deer,Alberta,T4P,Sobeys,0.593136478
+10988,Red Deer,Alberta,T4R,Safeway,0.503147402
+10931,Red Deer,Alberta,T4R,Sobeys,0.650932054
+10989,Edmonton,Alberta,T5A,Safeway,0.24029894
+10932,Edmonton,Alberta,T5A,Sobeys,1.045120022
+10990,Edmonton,Alberta,T5E,Safeway,1.157478421
+11043,Edmonton,Alberta,T5T,FreshCo,0.481618351
+11026,Edmonton,Alberta,T5T,IGA,0.504211032
+10991,Edmonton,Alberta,T5T,Safeway,0.639607093
+10933,Edmonton,Alberta,T5T,Sobeys,0.698932884
+11044,Edmonton,Alberta,T5X,FreshCo,0.365264282
+10992,Edmonton,Alberta,T5X,Safeway,0.622368156
+10934,Edmonton,Alberta,T5X,Sobeys,0.607353827
+11045,Edmonton,Alberta,T5Y,FreshCo,0.395803884
+11027,Edmonton,Alberta,T5Y,IGA,0.401861617
+10993,Edmonton,Alberta,T5Y,Safeway,0.673907813
+10935,Edmonton,Alberta,T5Y,Sobeys,0.553077029
+10994,Edmonton,Alberta,T5Z,Safeway,1.247420272
+11046,Edmonton,Alberta,T6J,FreshCo,0.313115035
+10995,Edmonton,Alberta,T6J,Safeway,0.612634667
+10936,Edmonton,Alberta,T6J,Sobeys,0.576680123
+11047,Edmonton,Alberta,T6L,FreshCo,0.435872295
+10996,Edmonton,Alberta,T6L,Safeway,0.55435329
+10937,Edmonton,Alberta,T6L,Sobeys,0.598921432
+10997,Edmonton,Alberta,T6M,Safeway,0.531978769
+10938,Edmonton,Alberta,T6M,Sobeys,0.553772769
+11048,Edmonton,Alberta,T6R,FreshCo,0.449705977
+10998,Edmonton,Alberta,T6R,Safeway,0.447993481
+10939,Edmonton,Alberta,T6R,Sobeys,0.472955095
+11049,Edmonton,Alberta,T6T,FreshCo,0.52645597
+10999,Edmonton,Alberta,T6T,Safeway,0.728332951
+10940,Edmonton,Alberta,T6T,Sobeys,0.188115434
+11050,Edmonton,Alberta,T6W,FreshCo,0.683052992
+11028,Edmonton,Alberta,T6W,IGA,0.826754655
+11000,Edmonton,Alberta,T6W,Safeway,0.830473599
+10941,Edmonton,Alberta,T6W,Sobeys,0.804023133
+11051,Edmonton,Alberta,T6X,FreshCo,0.584389434
+11001,Edmonton,Alberta,T6X,Safeway,0.591517256
+10942,Edmonton,Alberta,T6X,Sobeys,0.698143342
+11002,Parkland County,Alberta,T7X,Safeway,0.863729074
+10943,Parkland County,Alberta,T7X,Sobeys,0.86120225
+11052,Strathcona County,Alberta,T8A,FreshCo,0.263123483
+11003,Strathcona County,Alberta,T8A,Safeway,0.690296709
+10944,Strathcona County,Alberta,T8A,Sobeys,0.563564177
+11004,Strathcona County,Alberta,T8H,Safeway,0.486680272
+10945,Strathcona County,Alberta,T8H,Sobeys,0.55174721
+11053,St. Albert,Alberta,T8N,FreshCo,0.584107928
+11029,St. Albert,Alberta,T8N,IGA,0.609549149
+11005,St. Albert,Alberta,T8N,Safeway,0.729968655
+10946,St. Albert,Alberta,T8N,Sobeys,0.200204676
+11006,Grande Prairie,Alberta,T8V,Safeway,0.585795369
+10947,Grande Prairie,Alberta,T8V,Sobeys,0.604365411
+11007,Leduc,Alberta,T9E,Safeway,0.628007924
+10948,Leduc,Alberta,T9E,Sobeys,0.53722711
+11008,Wood Buffalo,Alberta,T9K,Safeway,0.663947748
+10949,Wood Buffalo,Alberta,T9K,Sobeys,0.648750089
+11055,Columbia-Shuswap B,British Columbia,V0E,Safeway,1.657555279
+11100,Columbia-Shuswap B,British Columbia,V0E,Thrifty Foods,1.487217169
+11056,Kootenay Boundary E / West Boundary,British Columbia,V0H,Safeway,1.243514515
+11101,Kootenay Boundary E / West Boundary,British Columbia,V0H,Thrifty Foods,1.209499016
+11057,Kitimat-Stikine D,British Columbia,V0J,Safeway,2.829643296
+11058,Mount Waddington B,British Columbia,V0N,Safeway,1.821581288
+11102,Mount Waddington B,British Columbia,V0N,Thrifty Foods,1.741026338
+11059,Alberni-Clayoquot C,British Columbia,V0R,Safeway,1.741685473
+11103,Alberni-Clayoquot C,British Columbia,V0R,Thrifty Foods,1.883037774
+11060,Kelowna,British Columbia,V1W,Safeway,1.751537515
+11061,Kelowna,British Columbia,V1Y,Safeway,1.752521525
+11062,Kamloops,British Columbia,V2B,Safeway,1.83198032
+11063,Chilliwack,British Columbia,V2P,Safeway,1.95301353
+11064,Chilliwack,British Columbia,V2R,Safeway,1.428791756
+11104,Chilliwack,British Columbia,V2R,Thrifty Foods,1.244024972
+11126,Abbotsford,British Columbia,V2S,FreshCo,0.603184318
+11065,Abbotsford,British Columbia,V2S,Safeway,1.095631631
+11105,Abbotsford,British Columbia,V2S,Thrifty Foods,0.736731406
+11127,Abbotsford,British Columbia,V2T,FreshCo,0.78573657
+11066,Abbotsford,British Columbia,V2T,Safeway,1.045405015
+11106,Abbotsford,British Columbia,V2T,Thrifty Foods,1.020641932
+11128,Maple Ridge,British Columbia,V2X,FreshCo,0.924071215
+11067,Maple Ridge,British Columbia,V2X,Safeway,0.333423266
+11107,Maple Ridge,British Columbia,V2X,Thrifty Foods,1.027745372
+11129,Langley,British Columbia,V2Y,FreshCo,0.587308082
+11068,Langley,British Columbia,V2Y,Safeway,0.862276404
+11108,Langley,British Columbia,V2Y,Thrifty Foods,0.655704567
+11130,Langley,British Columbia,V3A,FreshCo,0.538440522
+11069,Langley,British Columbia,V3A,Safeway,0.872089351
+11109,Langley,British Columbia,V3A,Thrifty Foods,0.649248726
+11131,Port Coquitlam,British Columbia,V3B,FreshCo,0.890376282
+11070,Port Coquitlam,British Columbia,V3B,Safeway,0.857085237
+11110,Port Coquitlam,British Columbia,V3B,Thrifty Foods,0.914162097
+11071,Port Coquitlam,British Columbia,V3C,Safeway,1.736408364
+11072,Coquitlam,British Columbia,V3E,Safeway,0.922664863
+11111,Coquitlam,British Columbia,V3E,Thrifty Foods,0.902304387
+11073,Port Moody,British Columbia,V3H,Safeway,2.028536285
+11074,Coquitlam,British Columbia,V3J,Safeway,1.211801088
+11112,Coquitlam,British Columbia,V3J,Thrifty Foods,1.119441224
+11132,New Westminster,British Columbia,V3M,FreshCo,0.793199519
+11075,New Westminster,British Columbia,V3M,Safeway,0.876074211
+11113,New Westminster,British Columbia,V3M,Thrifty Foods,0.857417537
+11076,Burnaby,British Columbia,V3N,Safeway,1.0554976
+11114,Burnaby,British Columbia,V3N,Thrifty Foods,1.046347418
+11133,Surrey,British Columbia,V3R,FreshCo,0.441073844
+11077,Surrey,British Columbia,V3R,Safeway,1.202703424
+11115,Surrey,British Columbia,V3R,Thrifty Foods,1.223750408
+11134,Surrey,British Columbia,V3S,FreshCo,1.16003939
+11097,Surrey,British Columbia,V3S,IGA,0.959172692
+11078,Surrey,British Columbia,V3S,Safeway,1.331285472
+11054,Surrey,British Columbia,V3S,Sobeys,0.369375762
+11116,Surrey,British Columbia,V3S,Thrifty Foods,1.266965553
+11079,Surrey,British Columbia,V3T,Safeway,0.517070024
+11117,Surrey,British Columbia,V3T,Thrifty Foods,1.545537602
+11135,Surrey,British Columbia,V3V,FreshCo,0.622774703
+11080,Surrey,British Columbia,V3V,Safeway,0.789035737
+11118,Surrey,British Columbia,V3V,Thrifty Foods,0.987574554
+11136,Surrey,British Columbia,V3W,FreshCo,0.806182276
+11098,Surrey,British Columbia,V3W,IGA,1.081044422
+11081,Surrey,British Columbia,V3W,Safeway,1.174852299
+11119,Surrey,British Columbia,V3W,Thrifty Foods,1.155141175
+11082,Surrey,British Columbia,V3Z,Safeway,1.682656827
+11083,Surrey,British Columbia,V4A,Safeway,1.650307503
+11137,Delta,British Columbia,V4C,FreshCo,0.610769426
+11084,Delta,British Columbia,V4C,Safeway,0.701999082
+11120,Delta,British Columbia,V4C,Thrifty Foods,0.79411956
+11138,Surrey,British Columbia,V4N,FreshCo,0.662228837
+11099,Surrey,British Columbia,V4N,IGA,0.963184058
+11085,Surrey,British Columbia,V4N,Safeway,1.388307185
+11121,Surrey,British Columbia,V4N,Thrifty Foods,1.369551753
+11086,Burnaby,British Columbia,V5C,Safeway,1.653505535
+11139,Burnaby,British Columbia,V5H,FreshCo,0.722480123
+11087,Burnaby,British Columbia,V5H,Safeway,0.899420198
+11122,Burnaby,British Columbia,V5H,Thrifty Foods,0.785848757
+11140,Vancouver,British Columbia,V5R,FreshCo,0.671301097
+11088,Vancouver,British Columbia,V5R,Safeway,0.788263001
+11123,Vancouver,British Columbia,V5R,Thrifty Foods,0.789759395
+11089,Richmond,British Columbia,V6X,Safeway,1.802460025
+11141,Richmond,British Columbia,V6Y,FreshCo,0.636996813
+11090,Richmond,British Columbia,V6Y,Safeway,0.733703732
+11124,Richmond,British Columbia,V6Y,Thrifty Foods,0.783789
+11091,Richmond,British Columbia,V7C,Safeway,1.6699877
+11092,Richmond,British Columbia,V7E,Safeway,2.1099631
+11093,Esquimalt,British Columbia,V9A,Safeway,1.693234932
+11142,Highlands,British Columbia,V9B,FreshCo,0.532779427
+11094,Highlands,British Columbia,V9B,Safeway,0.757098718
+11125,Highlands,British Columbia,V9B,Thrifty Foods,0.895976713
+11095,Nanaimo,British Columbia,V9R,Safeway,1.47601476
+11096,Nanaimo,British Columbia,V9T,Safeway,1.615129151
